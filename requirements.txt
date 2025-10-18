@@ -1,0 +1,15 @@
+gpustat==1.1.1
+midi==0.2.3
+miditok==2.1.6
+miditoolkit==0.1.16
+mido==1.2.9
+music21==8.3.0
+muspy==0.5.0
+numpy==1.21.0
+pandas==1.4.2
+pretty-midi==0.2.9
+pypianoroll==1.0.4
+pytorch-fast-transformers==0.4.0
+tokenizers==0.13.3
+torch==1.9.1+cu111
+torchtext==0.10.1
